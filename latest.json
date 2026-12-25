@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "file": "Runner-1.4.apk",
-  "sha256": "13ae2a79a6ffdf5cc223231bc33b4932962dba8e390a042ae2fd5a9d4a9e1f55",
-  "notes": "Drives under a mile aren't logged. The engine is set to your 3.4L V6."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "file": "Runner-1.5.apk",
+  "sha256": "3468acadf4fa5f7490a7a915914b0c0a03d55713bdb8bf98592263dcf602a3ca",
+  "notes": "Early warnings and maintenance reminders on the Truck tab, the last minute of readings with each question, a Share button, follow-ups that remember quick answers, and notes on work trips."
 }
