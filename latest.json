@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "file": "Runner-1.2.apk",
-  "sha256": "d9b091adcc05ac2590ace5f598b02d3552beaac30bb896bb78099f09727c2e11",
-  "notes": "The mic stays open while you pause. Tap Send when you're done, or Cancel."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "file": "Runner-1.3.apk",
+  "sha256": "1c7e5401d2f68c51b3c42ddbbf5c1f7591d4783a8f21e2b356ebfe639374ff95",
+  "notes": "Backs up every trip to a Google Sheet in your Drive, with restore for a new phone. Remove key now asks first."
 }
